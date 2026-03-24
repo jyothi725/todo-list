@@ -142,6 +142,9 @@ li{
     width: 20px;
     height: 20px;
 }
+p{
+    word-break: break-all;
+}
 .completed p {
     text-decoration: line-through;
     color: var(--completed);
